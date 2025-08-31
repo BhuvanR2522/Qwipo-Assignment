@@ -1,0 +1,20 @@
+{
+  "name": "customer-management-app",
+  "version": "1.0.0",
+  "description": "Full-stack customer management application with Node.js backend and React frontend",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "setup": "npm run install-all && npm run db:init"
+  },
+  "keywords": ["customer", "management", "fullstack", "nodejs", "react"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
